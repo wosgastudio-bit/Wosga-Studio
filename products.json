@@ -1,0 +1,9 @@
+[
+  {
+    "title": "Ejemplo de producto",
+    "description": "Reemplaza este registro con un producto real y agrega la URL de su fotografía.",
+    "category": "Impresión",
+    "image": "",
+    "active": false
+  }
+]
